@@ -1,0 +1,696 @@
+{
+    "streak": 1,
+    "last_practice_date": "2026-04-10",
+    "total_sessions": 11,
+    "history": [
+        {
+            "date": "2026-03-17T09:32:01.529093",
+            "score": 77,
+            "mode": "challenge",
+            "feedback": [
+                "Try to articulate more clearly. You said 'February' but the target was 'Red lorry yellow lorry'."
+            ]
+        },
+        {
+            "date": "2026-03-17T09:19:43.082945",
+            "score": 76,
+            "mode": "challenge",
+            "feedback": [
+                "Detailed Coach Analysis: For the word 'which', your lip rounding was insufficient. Native speakers create a distinct, tight 'O' shape here to project the vowel clearly. Try pushing your lips forward and rounding them significantly more.",
+                "Detailed Coach Analysis: For the word 'which', your lip rounding was insufficient. Native speakers create a distinct, tight 'O' shape here to project the vowel clearly. Try pushing your lips forward and rounding them significantly more."
+            ]
+        },
+        {
+            "date": "2026-03-17T09:19:40.739134",
+            "score": 76,
+            "mode": "challenge",
+            "feedback": [
+                "Detailed Coach Analysis: For the word 'which', your lip rounding was insufficient. Native speakers create a distinct, tight 'O' shape here to project the vowel clearly. Try pushing your lips forward and rounding them significantly more.",
+                "Detailed Coach Analysis: For the word 'which', your lip rounding was insufficient. Native speakers create a distinct, tight 'O' shape here to project the vowel clearly. Try pushing your lips forward and rounding them significantly more."
+            ]
+        },
+        {
+            "date": "2026-03-17T09:13:57.925896",
+            "score": 73,
+            "mode": "free",
+            "feedback": [
+                "Detailed Coach Analysis: For the word 'tuesday', your lip rounding was insufficient. Native speakers create a distinct, tight 'O' shape here to project the vowel clearly. Try pushing your lips forward and rounding them significantly more.",
+                "Detailed Coach Analysis: For the word 'morning', your lip rounding was insufficient. Native speakers create a distinct, tight 'O' shape here to project the vowel clearly. Try pushing your lips forward and rounding them significantly more."
+            ]
+        },
+        {
+            "date": "2026-03-17T09:13:54.973388",
+            "score": 73,
+            "mode": "free",
+            "feedback": [
+                "Detailed Coach Analysis: For the word 'tu', your lip rounding was insufficient. Native speakers create a distinct, tight 'O' shape here to project the vowel clearly. Try pushing your lips forward and rounding them significantly more.",
+                "Detailed Coach Analysis: For the word 'morning', your lip rounding was insufficient. Native speakers create a distinct, tight 'O' shape here to project the vowel clearly. Try pushing your lips forward and rounding them significantly more."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:12:50.282667",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:12:24.115182",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:12:05.211999",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:11:43.143132",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:11:27.902279",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:11:09.580186",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:10:39.309027",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:10:24.932920",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:10:09.931474",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:09:49.162973",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:09:24.476987",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:09:08.981542",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:08:53.167945",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:08:39.131324",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:08:22.342156",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:08:09.764937",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:07:58.569988",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:07:40.389065",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:07:29.285317",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:07:17.012580",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:06:58.064803",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:06:48.042160",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:06:37.685431",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:06:24.381580",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:06:08.971901",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:05:58.084746",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:05:46.168539",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:05:38.131483",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:05:17.470452",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:05:08.121575",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:04:43.911337",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:04:36.971562",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:04:30.236312",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:04:24.595362",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:04:18.774546",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:04:13.292026",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:04:06.953986",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:03:56.204011",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:03:50.533866",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:03:45.325682",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:03:41.302010",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:03:37.616990",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:03:33.998515",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:03:30.319984",
+            "score": 87,
+            "mode": "free",
+            "feedback": [
+                "Detailed Coach Analysis: For the word 'jishnu', your lip rounding was insufficient. Native speakers create a distinct, tight 'O' shape here to project the vowel clearly. Try pushing your lips forward and rounding them significantly more.",
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "date": "2026-03-16T19:03:27.990631",
+            "score": 94,
+            "mode": "free",
+            "feedback": [
+                "Vocal Tone Feedback: Your pitch is reading as quite high and tense. To sound more confident and fluent, try relaxing your vocal cords, dropping your shoulders, and speaking from your chest to create a deeper, more resonant sound."
+            ]
+        },
+        {
+            "s": 84,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103912,
+            "l": "en-AU"
+        },
+        {
+            "s": 96,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103913,
+            "l": "en-AU"
+        },
+        {
+            "s": 90,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103914,
+            "l": "en-AU"
+        },
+        {
+            "s": 76,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103916,
+            "l": "en-AU"
+        },
+        {
+            "s": 67,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103917,
+            "l": "en-AU"
+        },
+        {
+            "s": 71,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103919,
+            "l": "en-AU"
+        },
+        {
+            "s": 71,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103922,
+            "l": "en-AU"
+        },
+        {
+            "s": 75,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103924,
+            "l": "en-AU"
+        },
+        {
+            "s": 71,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103934,
+            "l": "en-AU"
+        },
+        {
+            "s": 71,
+            "m": "word",
+            "f": "Tone: Lower your pitch slightly.",
+            "t": 1774103937,
+            "l": "en-AU"
+        },
+        {
+            "s": 71,
+            "m": "word",
+            "f": "Almost! You said 'my name is Jishnu my name is Vishnu'.",
+            "t": 1774103940,
+            "l": "en-AU"
+        },
+        {
+            "s": 82,
+            "m": "free",
+            "f": "'new': Round lips more.",
+            "t": 1774105456,
+            "l": "en-US"
+        },
+        {
+            "s": 82,
+            "m": "free",
+            "f": "'new': Round lips more.",
+            "t": 1774105457,
+            "l": "en-US"
+        },
+        {
+            "s": 90,
+            "m": "free",
+            "f": "Tip: Fully pronounce 'r' sounds inside words.",
+            "t": 1774176926,
+            "l": "en-US"
+        },
+        {
+            "s": 91,
+            "m": "free",
+            "f": "Tip: Fully pronounce 'r' sounds inside words.",
+            "t": 1774176928,
+            "l": "en-US"
+        },
+        {
+            "s": 87,
+            "m": "free",
+            "f": "'jishnu': Round lips more.",
+            "t": 1774176929,
+            "l": "en-US"
+        },
+        {
+            "s": 87,
+            "m": "free",
+            "f": "'jishnu': Round lips more.",
+            "t": 1774176930,
+            "l": "en-US"
+        },
+        {
+            "s": 79,
+            "m": "word",
+            "f": "Almost! You said 'Coca'.",
+            "t": 1774188048,
+            "l": "en-AU"
+        },
+        {
+            "s": 89,
+            "m": "word",
+            "f": "Perfect match!",
+            "t": 1774188049,
+            "l": "en-AU"
+        },
+        {
+            "s": 71,
+            "m": "word",
+            "f": "Almost! You said 'Coca-Cola Coca-Cola'.",
+            "t": 1774188050,
+            "l": "en-AU"
+        },
+        {
+            "s": 46,
+            "m": "word",
+            "f": "Almost! You said 'Tollywood Tollywood'.",
+            "t": 1774189369,
+            "l": "en-AU"
+        },
+        {
+            "s": 46,
+            "m": "word",
+            "f": "Almost! You said 'Tollywood Tollywood Tollywood Tollywood'.",
+            "t": 1774189371,
+            "l": "en-AU"
+        },
+        {
+            "s": 44,
+            "m": "word",
+            "f": "Almost! You said 'Tollywood Tollywood Tollywood Tollywood'.",
+            "t": 1774189373,
+            "l": "en-AU"
+        },
+        {
+            "s": 46,
+            "m": "word",
+            "f": "Almost! You said 'Tollywood Tollywood Tollywood Tollywood Tollywood to'.",
+            "t": 1774189382,
+            "l": "en-AU"
+        },
+        {
+            "s": 69,
+            "m": "word",
+            "f": "Excellent pronunciation!",
+            "t": 1774189427,
+            "l": "en-AU"
+        },
+        {
+            "s": 42,
+            "m": "word",
+            "f": "Almost! You said 'Dera Dera'.",
+            "t": 1774189487,
+            "l": "en-AU"
+        },
+        {
+            "s": 56,
+            "m": "word",
+            "f": "Almost! You said 'Dena Data'.",
+            "t": 1774189491,
+            "l": "en-AU"
+        },
+        {
+            "s": 61,
+            "m": "word",
+            "f": "Almost! You said 'Dena Data'.",
+            "t": 1774189492,
+            "l": "en-AU"
+        },
+        {
+            "s": 56,
+            "m": "word",
+            "f": "Almost! You said 'Dena Data'.",
+            "t": 1774189494,
+            "l": "en-AU"
+        },
+        {
+            "s": 61,
+            "m": "word",
+            "f": "Almost! You said 'Dena Data'.",
+            "t": 1774189496,
+            "l": "en-AU"
+        },
+        {
+            "s": 68,
+            "m": "sentence",
+            "f": "Lips too open for 'practice'",
+            "t": 1774189716,
+            "l": "en-AU"
+        },
+        {
+            "s": 51,
+            "m": "sentence",
+            "f": "Lips too open for 'let's'",
+            "t": 1774189827,
+            "l": "en-US"
+        },
+        {
+            "s": 78,
+            "m": "sentence",
+            "f": "Lips too open for 'let's'",
+            "t": 1774189829,
+            "l": "en-US"
+        },
+        {
+            "s": 68,
+            "m": "sentence",
+            "f": "Lips too open for 'let's'",
+            "t": 1774189831,
+            "l": "en-US"
+        },
+        {
+            "s": 54,
+            "m": "sentence",
+            "f": "Lips too open for 'let's'",
+            "t": 1774189832,
+            "l": "en-US"
+        },
+        {
+            "s": 66,
+            "m": "sentence",
+            "f": "Open mouth more for: the, word, let's \u2022 Lips too open for: word, practice \u2022 Tip: Fully pronounce 'r' sounds inside words. \u2022 Tip: Use a flap 'd' sound for 't' between vowels.",
+            "t": 1774190395,
+            "l": "en-US"
+        },
+        {
+            "s": 57,
+            "m": "free",
+            "f": [
+                "Open mouth more for: jishnu \u2022 Lips too open for: jishnu \u2022 Tip: Fully pronounce 'r' sounds inside words. \u2022 Tip: Use a flap 'd' sound for 't' between vowels.",
+                "Tip: Fully pronounce 'r' sounds inside words. \u2022 Tip: Use a flap 'd' sound for 't' between vowels."
+            ],
+            "t": 1775837094,
+            "l": "en-US",
+            "as": 82,
+            "ls": 20
+        },
+        {
+            "s": 72,
+            "m": "sentence",
+            "f": [
+                "Open mouth more for: make, the, let's \u2022 Lips too open for: make, let's, bring \u2022 Tip: Fully pronounce 'r' sounds inside words. \u2022 Tip: Use a flap 'd' sound for 't' between vowels.",
+                "Open mouth more for: let's, ladder, tomorrow \u2022 Lips too open for: make, let's, bring \u2022 Tip: Fully pronounce 'r' sounds inside words. \u2022 Tip: Use a flap 'd' sound for 't' between vowels.",
+                "Open mouth more for: sure, let's, ladder \u2022 Lips too open for: make, let's, we \u2022 Tip: Fully pronounce 'r' sounds inside words. \u2022 Tip: Use a flap 'd' sound for 't' between vowels.",
+                "Try to follow the sentence rhythm. \u2022 Open mouth more for: make, let's \u2022 Lips too open for: make, let's \u2022 Tip: Fully pronounce 'r' sounds inside words.",
+                "Try to follow the sentence rhythm. \u2022 Lips too open for: let's \u2022 Tip: Fully pronounce 'r' sounds inside words. \u2022 Tip: Use a flap 'd' sound for 't' between vowels."
+            ],
+            "t": 1775837150,
+            "l": "en-US",
+            "as": 98,
+            "ls": 35
+        }
+    ],
+    "profile": {
+        "preferred_accent": "en-US",
+        "mode": "free",
+        "goal": "Improve fluency"
+    }
+}

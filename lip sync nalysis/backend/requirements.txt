@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+librosa
+numpy
+scipy
+SpeechRecognition
+websockets
+pydub
+textblob
+python-Levenshtein
+joblib
+deep-translator
+g2p-en

@@ -1,0 +1,122 @@
+[
+  {
+    "input": "School",
+    "region": "Tamil Nadu",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "i-skool-oo", "common_errors": ["Adding i-prefix"], "mother_tongue_influence": "Tamil phonology avoids starting with 's' clusters." },
+    "correct_pronunciation": { "phonetic": "skool", "syllable_break": "school", "stress_pattern": "Single syllable", "tips": "Clean hiss for 'S'." },
+    "variants": { "accented": "i-skool-u", "correct": "school", "slow": "s-c-h-o-o-l" },
+    "global_variants": { "uk": { "word": "School", "phonetic": "skuːl" }, "usa": { "word": "School", "phonetic": "skul" } }
+  },
+  {
+    "input": "Station",
+    "region": "Punjab",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "e-stay-shun", "common_errors": ["Adding e-prefix"] },
+    "correct_pronunciation": { "phonetic": "stay-shun", "syllable_break": "sta-tion", "stress_pattern": "STAY-shun" },
+    "variants": { "accented": "e-station", "correct": "station", "slow": "s-t-a-t-i-o-n" },
+    "global_variants": { "uk": { "word": "Station", "phonetic": "ˈsteɪʃn" }, "usa": { "word": "Station", "phonetic": "ˈsteɪʃn" } }
+  },
+  {
+    "input": "Development",
+    "region": "Maharashtra",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "de-vail-up-ment", "common_errors": ["Long 'ai' vowel"] },
+    "correct_pronunciation": { "phonetic": "de-vel-up-ment", "syllable_break": "de-vel-op-ment", "stress_pattern": "de-VEL-op-ment" },
+    "variants": { "accented": "de-vail-up-ment", "correct": "development", "slow": "d-e-v-e-l-o-p-m-e-n-t" },
+    "global_variants": { "uk": { "word": "Development", "phonetic": "dɪˈvɛləpmənt" }, "usa": { "word": "Development", "phonetic": "dɪˈvɛləpmənt" } }
+  },
+  {
+    "input": "Vehicle",
+    "region": "Karnataka",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "vee-hee-kal / wee-kal", "common_errors": ["V-W confusion", "H sound issues"] },
+    "correct_pronunciation": { "phonetic": "vee-uh-kul", "syllable_break": "ve-hi-cle", "stress_pattern": "VE-hi-cle", "tips": "H is silent." },
+    "variants": { "accented": "vee-hee-kal", "correct": "vehicle", "slow": "v-e-h-i-c-l-e" },
+    "global_variants": { "uk": { "word": "Vehicle", "phonetic": "ˈviːəkl" }, "usa": { "word": "Vehicle", "phonetic": "ˈviɪkəl" } }
+  },
+  {
+    "input": "Strength",
+    "region": "Assam",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "is-tren-th", "common_errors": ["Prefix vowel"] },
+    "correct_pronunciation": { "phonetic": "strenkth", "syllable_break": "strength", "stress_pattern": "Single syllable" },
+    "variants": { "accented": "i-strength", "correct": "strength", "slow": "s-t-r-e-n-g-t-h" }
+  },
+  {
+    "input": "Teacher",
+    "region": "Bihar",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "tee-charr", "common_errors": ["Heavy retroflex 'r'"], "mother_tongue_influence": "Bhojpuri speakers tend to trill the word-ending 'r' very heavily compared to the silent or soft English 'r'." },
+    "correct_pronunciation": { "phonetic": "tee-chuh", "syllable_break": "teach-er", "stress_pattern": "TEACH-er", "tips": "Let the final 'r' be almost silent. Just a soft breath." },
+    "variants": { "accented": "tee-char", "correct": "teacher", "slow": "t-e-a-c-h-e-r" }
+  },
+  {
+    "input": "Orange",
+    "region": "Goa",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "o-ran-j", "common_errors": ["Vowel shortening", "Portuguese-influenced 'o' sound"], "mother_tongue_influence": "Konkani and Portuguese influences lead to a more rounded and closed 'o' sound." },
+    "correct_pronunciation": { "phonetic": "o-rinj", "syllable_break": "or-ange", "stress_pattern": "OR-ange", "tips": "The second syllable sounds like 'rinj' not 'ranj'." },
+    "variants": { "accented": "o-ran-j", "correct": "orange", "slow": "o-r-a-n-g-e" }
+  },
+  {
+    "input": "Yesterday",
+    "region": "Haryana",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "jester-day", "common_errors": ["Substituting 'y' with 'j'"], "mother_tongue_influence": "In Haryanvi and some rural Hindi dialects, the 'y' sound is often hardened into 'j'." },
+    "correct_pronunciation": { "phonetic": "yes-ter-day", "syllable_break": "yes-ter-day", "stress_pattern": "YES-ter-day", "tips": "Make the 'Y' sound soft, like saying 'ee' quickly before 'es'." },
+    "variants": { "accented": "jester-day", "correct": "yesterday", "slow": "y-e-s-t-e-r-d-a-y" }
+  },
+  {
+    "input": "Paper",
+    "region": "Kashmir",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "phe-par", "common_errors": ["Substituting 'p' with 'ph'"], "mother_tongue_influence": "Kashmiri phonology has distinct aspirated and unaspirated stops, often leading speakers to over-aspirate 'p' into 'ph'." },
+    "correct_pronunciation": { "phonetic": "pay-per", "syllable_break": "pa-per", "stress_pattern": "PA-per", "tips": "Ensure a sharp 'P' sound (like a small explosion of air) without turning it into an 'F' or 'PH'." },
+    "variants": { "accented": "phe-par", "correct": "paper", "slow": "p-a-p-e-r" }
+  },
+  {
+    "input": "Environment",
+    "region": "Madhya Pradesh",
+    "category": "India Accent",
+    "native_pronunciation": { "phonetic": "en-vayer-ment", "common_errors": ["Misplacing stress", "Vowel elongation"], "mother_tongue_influence": "Central Indian Hindi speakers often lengthen the second syllable vowel into an 'ai' or 'ay' sound." },
+    "correct_pronunciation": { "phonetic": "en-vy-ron-ment", "syllable_break": "en-vi-ron-ment", "stress_pattern": "en-VI-ron-ment", "tips": "Put the strength on the 'VI' part. The middle 'o' is very short." },
+    "variants": { "accented": "en-vayer-ment", "correct": "environment", "slow": "e-n-v-i-r-o-n-m-e-n-t" }
+  },
+  {
+    "input": "Schedule",
+    "region": "Global",
+    "category": "Global English",
+    "native_pronunciation": { "phonetic": "Varies by country" },
+    "correct_pronunciation": { "phonetic": "sked-yool", "syllable_break": "sched-ule", "stress_pattern": "SCHED-ule" },
+    "variants": { "accented": "shed-yool", "correct": "sked-yool", "slow": "s-c-h-e-d-u-l-e" },
+    "global_variants": { "uk": { "word": "Schedule", "phonetic": "ˈʃɛdjuːl" }, "usa": { "word": "Schedule", "phonetic": "ˈskɛdʒuːl" } }
+  },
+  {
+    "input": "Biscuit / Cookie",
+    "region": "Global",
+    "category": "Global English",
+    "native_pronunciation": { "phonetic": "bis-kit / kook-ee" },
+    "correct_pronunciation": { "phonetic": "bis-kit", "syllable_break": "bis-cuit", "stress_pattern": "BIS-cuit" },
+    "variants": { "accented": "biscuit", "correct": "biscuit", "slow": "b-i-s-c-u-i-t" },
+    "global_variants": { "uk": { "word": "Biscuit", "phonetic": "ˈbɪskɪt" }, "usa": { "word": "Cookie", "phonetic": "ˈkʊki" } }
+  },
+  {
+    "input": "Lift / Elevator",
+    "region": "Global",
+    "category": "Global English",
+    "native_pronunciation": { "phonetic": "lift / el-uh-vay-tor" },
+    "correct_pronunciation": { "phonetic": "lift", "syllable_break": "lift", "stress_pattern": "Single syllable" },
+    "variants": { "accented": "lift", "correct": "elevator", "slow": "l-i-f-t" },
+    "global_variants": { "uk": { "word": "Lift", "phonetic": "lɪft" }, "usa": { "word": "Elevator", "phonetic": "ˈɛləˌveɪtər" } }
+  },
+  {
+    "input": "Flat / Apartment",
+    "region": "Global",
+    "category": "Global English",
+    "native_pronunciation": { "phonetic": "flat / uh-part-ment" },
+    "correct_pronunciation": { "phonetic": "flat", "syllable_break": "flat", "stress_pattern": "Single syllable" },
+    "variants": { "accented": "flat", "correct": "apartment", "slow": "f-l-a-t" },
+    "global_variants": { "uk": { "word": "Flat", "phonetic": "flæt" }, "usa": { "word": "Apartment", "phonetic": "əˈpɑːrtmənt" } }
+  }
+]
